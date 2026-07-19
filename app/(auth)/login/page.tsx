@@ -77,18 +77,23 @@ export default function LoginPage() {
           </p>
         </div>
 
-        <div className="mt-4 grid grid-cols-2 gap-2 text-xs">
-          {[
-            { role: "Customer", email: "customer@demo.com" },
-            { role: "Retailer", email: "retailer@demo.com" },
-            { role: "Manager", email: "manager@demo.com" },
-            { role: "Admin", email: "admin@demo.com" },
-          ].map((d) => (
-            <div key={d.role} className="bg-white/5 rounded-lg p-2 text-center">
-              <p className="text-white/60 font-medium">{d.role}</p>
-              <p className="text-white/30">{d.email}</p>
-            </div>
-          ))}
+        <div className="mt-4">
+          <p className="text-white/30 text-xs text-center mb-2">Demo portals</p>
+          <div className="grid grid-cols-2 gap-2 text-xs">
+            {[
+              { role: "Customer", href: "/customer/dashboard" },
+              { role: "Retailer", href: "/retailer/dashboard" },
+              { role: "Manager", href: "/manager/dashboard" },
+              { role: "Admin", href: "/admin/dashboard" },
+              { role: "Service Center", href: "/service-center/dashboard" },
+              { role: "IMEI Scanner", href: "/retailer/imei-scanner" },
+            ].map((d) => (
+              <Link key={d.role} href={d.href} className="bg-white/5 hover:bg-white/10 rounded-lg p-2 text-center transition-all">
+                <p className="text-indigo-400 font-medium">{d.role}</p>
+                <p className="text-white/30">→ Open Portal</p>
+              </Link>
+            ))}
+          </div>
         </div>
       </GlassCard>
     </motion.div>

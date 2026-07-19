@@ -1,0 +1,38 @@
+  ▲ Next.js 15.0.0
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../typescript/lib/typescript' in c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build for build dependencies doesn't lead to expected result 'C:\Users\abhis\Desktop\hap care\node_modules\typescript\lib\typescript.js', but to 'c:\Users\abhis\Desktop\hap care\node_modules\typescript\lib\typescript.js' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../typescript/lib/typescript (expected C:\Users\abhis\Desktop\hap care\node_modules\typescript\lib\typescript.js)
+<w>  at file dependencies c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\load-jsconfig.js
+<w>  at file c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\load-jsconfig.js
+<w>  at file dependencies c:\Users\abhis\Desktop\hap care\node_modules\next\dist\server\dev\turbopack-utils.js
+<w>  at file c:\Users\abhis\Desktop\hap care\node_modules\next\dist\server\dev\turbopack-utils.js
+<w>  at file dependencies c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\swc\index.js
+<w>  at file c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\webpack\plugins\minify-webpack-plugin\src\index.js
+<w>  at file c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\webpack\plugins\minify-webpack-plugin\src\index.js
+<w>  at file dependencies c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\webpack-config.js
+<w>  at file c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\webpack-config.js
+<w>  at file dependencies c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at file c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+<w>  at resolve commonjs c:\Users\abhis\Desktop\hap care\node_modules\next\dist\build\webpack\loaders\next-swc-loader.js
+Failed to compile.
+
+app\(admin)\dashboard\page.tsx
+You cannot have two parallel pages that resolve to the same path. Please check /(admin)/dashboard/page and /(customer)/dashboard/page. Refer to the route group docs for more information: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+
+app\(admin)\payments\page.tsx
+You cannot have two parallel pages that resolve to the same path. Please check /(admin)/payments/page and /(customer)/payments/page. Refer to the route group docs for more information: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+
+app\(admin)\plans\page.tsx
+You cannot have two parallel pages that resolve to the same path. Please check /(admin)/plans/page and /(marketing)/plans/page. Refer to the route group docs for more information: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+
+app\(customer)\dashboard\page.tsx
+You cannot have two parallel pages that resolve to the same path. Please check /(admin)/dashboard/page and /(customer)/dashboard/page. Refer to the route group docs for more information: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+
+app\(customer)\payments\page.tsx
+You cannot have two parallel pages that resolve to the same path. Please check /(admin)/payments/page and /(customer)/payments/page. Refer to the route group docs for more information: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+
+
+> Build failed because of webpack errors

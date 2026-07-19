@@ -1,4 +1,5 @@
 "use client";
+import { useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { Shield, Smartphone, CheckCircle2, ArrowRight, Star, Zap, Lock, HeadphonesIcon, BarChart3, Users, MapPin, Award } from "lucide-react";
@@ -326,5 +327,4 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
   );
 }
 
-// Need useState import for FAQItem
-import { useState } from "react";
+
