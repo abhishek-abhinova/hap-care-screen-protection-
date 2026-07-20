@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
@@ -24,8 +24,16 @@ interface DashboardLayoutProps {
 
 export function DashboardLayout({ children, navItems, role, userName = "User" }: DashboardLayoutProps) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const pathname = usePathname();
   const { theme, setTheme } = useTheme();
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const resolvedTheme = mounted ? theme : "dark";
+  const isDarkTheme = resolvedTheme === "dark";
 
   const SidebarContent = () => (
     <div className="flex flex-col h-full">
@@ -108,8 +116,8 @@ export function DashboardLayout({ children, navItems, role, userName = "User" }:
           <div className="flex-1">
             <GlobalSearch />
           </div>
-          <button onClick={() => setTheme(theme === "dark" ? "light" : "dark")} className="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-all">
-            {theme === "dark" ? <Sun className="w-4 h-4 text-white/70" /> : <Moon className="w-4 h-4 text-white/70" />}
+          <button onClick={() => setTheme(isDarkTheme ? "light" : "dark")} className="p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-all">
+            {isDarkTheme ? <Sun className="w-4 h-4 text-white/70" /> : <Moon className="w-4 h-4 text-white/70" />}
           </button>
           <button className="relative p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-all">
             <Bell className="w-5 h-5 text-white/70" />
